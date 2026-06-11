@@ -2,7 +2,7 @@ name: "My Media for Alexa"
 description: "Stream your personal music library to Amazon Alexa devices using My Media for Alexa."
 version: "1.3.156"
 slug: "mymediaforalexa"
-init: false
+init: true
 homeassistant_api: false
 hassio_api: false
 auth_api: false
@@ -32,6 +32,9 @@ ports_description:
 
 # Persistent storage mapping
 map:
+  - type: data
+    path: /data
+    read_only: false
   - type: media
     path: /medialibrary
     read_only: true
